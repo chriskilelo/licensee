@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('first_name', 150);
             $table->string('last_name', 150);
-            $table->string('email')->unique();
+            $table->string('email', 70)->unique();
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
             $table->boolean('is_active')->default(false);
